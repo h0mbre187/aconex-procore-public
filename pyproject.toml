@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aconex-procore"
+version = "0.2.0.dev0"
+description = "Aconex to Procore drawing transfer with plan, apply and verify"
+requires-python = ">=3.12"
+dependencies = []
+optional-dependencies = { xlsx = ["openpyxl"] }
+
+[project.scripts]
+aconex-procore = "aconex_procore.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

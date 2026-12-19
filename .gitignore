@@ -1,0 +1,21 @@
+# secrets: never commit
+creds.json
+token.json
+.procore/
+.aconex/
+*.secret*
+# run outputs
+plan*.csv
+apply_log*.csv
+procore_now*.json
+_procore_*_log.csv
+sync_*.json
+_seen_ids.txt
+Aconex Mail/
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+dist/

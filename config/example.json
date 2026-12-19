@@ -1,0 +1,11 @@
+{
+  "job": "Example job",
+  "company_id": 0,
+  "projects": {"Site A": 0, "Site B": 0},
+  "areas": {"Site A": 0, "Site B": 0},
+  "stations": {"S01": "Site A", "01-": "Site A", "S02": "Site B", "02-": "Site B"},
+  "title_hints": {"SITE A": "Site A", "SITEA": "Site A", "SITE B": "Site B"},
+  "exclude_title": ["CONTRACT SET"],
+  "exclude_suffix": ["-REF"],
+  "both_label": "Both stations"
+}

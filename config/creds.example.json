@@ -1,0 +1,7 @@
+{
+  "client_id": "PASTE CLIENT ID",
+  "client_secret": "PASTE CLIENT SECRET - keep this file in %USERPROFILE%\\.procore only, never in Dropbox or git",
+  "company_id": 0,
+  "projects": {"Site A": 0, "Site B": 0},
+  "areas": {"Site A": 0, "Site B": 0}
+}
